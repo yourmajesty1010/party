@@ -1,0 +1,1 @@
+(사용자가 제공한 MobilePartyApp 코드, 위에서 가져옴)
